@@ -1,3 +1,5 @@
+![home](https://github.com/Mossati/proof-of-concept/assets/47789542/15d0f89f-b84f-4376-874b-edd257813982)
+
 # Home
 Welcome to the proof-of-concept wiki!
 
